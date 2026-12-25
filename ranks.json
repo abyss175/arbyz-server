@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T15:49:08.979Z",
+  "updated": "2026-12-25T15:55:26.622Z",
   "ranks": [
     {
       "name": "None",
@@ -84,9 +84,9 @@
       "name": "abyss175",
       "kills": 9,
       "deaths": 18,
-      "playtimeMinutes": 234,
-      "online": true,
-      "lastSeen": "2026-12-25T15:49:04.000Z",
+      "playtimeMinutes": 236,
+      "online": false,
+      "lastSeen": "2026-12-25T15:50:47.000Z",
       "xp": 158,
       "kd": 0.5,
       "rank": "Silver III",
