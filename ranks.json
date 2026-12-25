@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26T09:58:01.224Z",
+  "updated": "2026-12-25T15:45:04.711Z",
   "ranks": [
     {
       "name": "None",
@@ -82,14 +82,14 @@
     {
       "steamId": "76561199783123219",
       "name": "abyss175",
-      "kills": 0,
-      "deaths": 11,
-      "playtimeMinutes": 83,
-      "online": false,
-      "lastSeen": "2026-11-24T16:50:45.000Z",
-      "xp": 106,
-      "kd": 0,
-      "rank": "Silver II",
+      "kills": 9,
+      "deaths": 18,
+      "playtimeMinutes": 230,
+      "online": true,
+      "lastSeen": "2026-12-25T15:45:04.000Z",
+      "xp": 158,
+      "kd": 0.5,
+      "rank": "Silver III",
       "avatar": "https://avatars.steamstatic.com/bf251b42d11a028fdf466fa98fe369a2a29b50fd_full.jpg",
       "profileUrl": "https://steamcommunity.com/profiles/76561199783123219/"
     },
@@ -104,7 +104,7 @@
       "xp": 66,
       "kd": 0.56,
       "rank": "Silver I",
-      "avatar": "https://avatars.steamstatic.com/2d816f1ff40fda3115793fb5394c4192d4038e12_full.jpg",
+      "avatar": "https://avatars.steamstatic.com/0fd53fec26eb546543e818b4be468543b1fd8599_full.jpg",
       "profileUrl": "https://steamcommunity.com/profiles/76561199550252207/"
     },
     {
@@ -118,7 +118,7 @@
       "xp": 63,
       "kd": 0.44,
       "rank": "Silver I",
-      "avatar": "https://avatars.steamstatic.com/01e8ff29f1151bcef409c568acbb0d2304cfdf4c_full.jpg",
+      "avatar": "https://avatars.steamstatic.com/89635dc89eb2a648c51c3ccc5e6a9e0791389d80_full.jpg",
       "profileUrl": "https://steamcommunity.com/id/Sykage/"
     },
     {
@@ -132,22 +132,36 @@
       "xp": 61,
       "kd": 0.08,
       "rank": "Silver I",
-      "avatar": "https://avatars.steamstatic.com/49b0ee0a1d80ecf5cf82a69797f3fc2c2c6136e2_full.jpg",
+      "avatar": "https://avatars.steamstatic.com/59af0e30334f4c7f00c8fb0cc9e5b32d21493638_full.jpg",
       "profileUrl": "https://steamcommunity.com/profiles/76561198712852604/"
     },
     {
       "steamId": "76561198723201507",
       "name": "Betmen",
-      "kills": 44,
-      "deaths": 131,
-      "playtimeMinutes": 648,
+      "kills": 46,
+      "deaths": 138,
+      "playtimeMinutes": 673,
       "online": false,
-      "lastSeen": "2026-11-22T19:54:54.000Z",
-      "xp": 2,
-      "kd": 0.34,
+      "lastSeen": "2026-12-25T13:09:48.000Z",
+      "xp": 30,
+      "kd": 0.33,
       "rank": "None",
       "avatar": "https://avatars.steamstatic.com/5c730f35cfb8655425fb05056ef0e6f8c30db16e_full.jpg",
       "profileUrl": "https://steamcommunity.com/profiles/76561198723201507/"
+    },
+    {
+      "steamId": "76561198311034701",
+      "name": "weak Kraus",
+      "kills": 0,
+      "deaths": 12,
+      "playtimeMinutes": 49,
+      "online": false,
+      "lastSeen": "2026-12-12T16:02:55.000Z",
+      "xp": 0,
+      "kd": 0,
+      "rank": "None",
+      "avatar": "https://avatars.steamstatic.com/80b1ab3ba96bd3822017f70c05e815369d6cfc25_full.jpg",
+      "profileUrl": "https://steamcommunity.com/profiles/76561198311034701/"
     }
   ]
 }
